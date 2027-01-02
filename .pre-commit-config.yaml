@@ -33,6 +33,7 @@ repos:
     hooks:
       - id: biome-check
         name: Check JavaScript with biome
+        files: \.(jsx?|tsx?|c(js|ts)|m(js|ts))$
   - repo: https://github.com/shellcheck-py/shellcheck-py
     rev: v0.10.0.1
     hooks:
@@ -48,6 +49,7 @@ repos:
                (^|/).?renovate(?:rc)?(?:\.json5?)?$|
                automerge-for-winrepo.json|
                configure-get-salt-versions.json|
+               configure-renovate-updates.json|
                default.json|
                github-actions.json|
                groupByManager.json|
